@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Furry team</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #f2f2f2;
+      padding: 10px;
+      text-align: center;
+   }
+    nav a {
+      margin: 70px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+    .team-member {
+      margin-top: 50px;
+      overflow: auto;
+      margin-bottom: 30px;
+      padding-bottom: 50px;
+      border-bottom: 1px solid #ccc;
+    }
+    .team-member img {
+      float: left;
+      margin-right: 15px;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+    }
+    .bio {
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#">About the team</a>
+    <a href="#">Funny photos</a>
+    <a href="#">Contact us</a>
+  </nav>
+
+  <!-- Team member 1: Pak -->
+  <div class="team-member">
+    <img src="https://placedog.net/150/150?id=201" alt="Pak">
+    <div class="bio">
+      <h3>Pak</h3>
+      <p>A small dog, very active and playful. Extremely kind and loved by everyone. He has a wonderful family that adores him.</p>
+    </div>
+  </div>
+  <!-- Team member 2: Barsik -->
+  <div class="team-member">
+    <img src="https://placedog.net/150/150?id=202" alt="Barsik">
+    <div class="bio">
+      <h3>Barsik</h3>
+      <p>A dark-colored dog full of energy who loves spending time outdoors. Smart, well-behaved, and loves to play. Very devoted to his owner.</p>
+    </div>
+  </div>
+   <!-- Team member 3: Luna -->
+  <div class="team-member">
+    <img src="https://placedog.net/150/150?id=203" alt="Luna">
+    <div class="bio">
+      <h3>Luna</h3>
+      <p>A well-behaved dog, calm and elegant. A true lady who loves long walks and always listens carefully.</p>
+    </div>
+  </div>
+  <!-- Team member 4: Max -->
+  <div class="team-member">
+    <img src="https://placedog.net/150/150?id=204" alt="Max">
+    <div class="bio">
+      <h3>Max</h3>
+      <p>A young, long-haired dog who is playful and very kind. He has a little girl owner, he treats her with the utmost love and loyalty.</p>
+    </div>
+  </div>
+</body>
+</html>
